@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.defcron/archivedotorg-mcp-unofficial",
+  "title": "Internet Archive MCP (Unofficial)",
+  "description": "Look up, read, and compare Wayback Machine captures using an unofficial open-source MCP server.",
+  "repository": {
+    "url": "https://github.com/defcron/archivedotorg-mcp-unofficial",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://archivedotorg-mcp-unofficial.defcronyke.workers.dev/mcp"
+    }
+  ]
+}

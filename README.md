@@ -110,6 +110,10 @@ Clients must support `Authorization: Bearer …` to use this mode. This release 
 
 URL queries and requested capture parameters are sent to the Internet Archive. Save operations ask the Archive to preserve public content and linked resources. This Worker has no application database and does not persist tool arguments or captured content. Cloudflare operational logs/traces and upstream logs can retain request metadata according to their policies. Avoid including private tokens in target URLs. See [PRIVACY.md](PRIVACY.md).
 
+## Support maintenance
+
+If this project is useful to your work, you can [sponsor its maintenance on GitHub](https://github.com/sponsors/defcron). Sponsorship supports compatibility checks and upkeep of the public Worker.
+
 ## Sources
 
 API behavior was checked against [Internet Archive's API overview](https://archive.org/help/wayback_api.php), [its CDX server documentation](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server), [its Save Page Now client and options](https://github.com/internetarchive/gospn), and [its Wayback comparison implementation](https://github.com/internetarchive/wayback-diff). MCP uses the [official TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk).

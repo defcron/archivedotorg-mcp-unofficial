@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Jeremy Carter",
+    "email": "jeremy@jeremycarter.ca",
+    "description": "Maintains developer tools for working with public web archives and reproducible software checks.",
+    "webpageUrl": {
+      "url": "https://github.com/defcron"
+    }
+  },
+  "projects": [
+    {
+      "guid": "archive-mcp",
+      "name": "Unofficial Internet Archive MCP",
+      "description": "MIT-licensed MCP connector for looking up Internet Archive captures, reading archived pages, and requesting preservation of public pages.",
+      "webpageUrl": {
+        "url": "https://github.com/defcron/archivedotorg-mcp-unofficial"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/defcron/archivedotorg-mcp-unofficial"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["web-archiving", "developer-tools", "mcp"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "github-sponsors",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/defcron"
+      }
+    ],
+    "plans": [
+      {
+        "guid": "connector-maintenance",
+        "status": "active",
+        "name": "Monthly connector maintenance",
+        "description": "Supports compatibility checks, archive API fixtures, and setup documentation for the connector.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": ["github-sponsors"]
+      },
+      {
+        "guid": "one-time-support",
+        "status": "active",
+        "name": "One-time connector support",
+        "description": "Supports maintenance of the connector and its public preview.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["github-sponsors"]
+      }
+    ]
+  }
+}

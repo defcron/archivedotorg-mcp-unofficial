@@ -112,7 +112,7 @@ URL queries and requested capture parameters are sent to the Internet Archive. S
 
 ## Support maintenance
 
-If this project is useful to your work, you can [sponsor its maintenance on GitHub](https://github.com/sponsors/defcron). Sponsorship supports compatibility checks and upkeep of the public Worker.
+If this project is useful to your work, you can [sponsor its maintenance on GitHub](https://github.com/sponsors/defcron). Sponsorship supports compatibility checks and upkeep of the public Worker. The [funding manifest](funding.json) lists one-time and monthly options.
 
 ## Sources
 

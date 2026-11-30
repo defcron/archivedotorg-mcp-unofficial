@@ -114,6 +114,12 @@ URL queries and requested capture parameters are sent to the Internet Archive. S
 
 If this project is useful to your work, you can [sponsor its maintenance on GitHub](https://github.com/sponsors/defcron). Sponsorship supports compatibility checks and upkeep of the public Worker. The [funding manifest](funding.json) lists one-time and monthly options.
 
+## Archive export and replay checks
+
+For archive transfers, use the [offline WARC download checker](https://gist.github.com/defcron/5edf3bce04c7f926a283a8a4822023c4) to compare compressed files against a complete WASAPI-style inventory. The [synthetic WARC replay fixture](https://gist.github.com/defcron/07ef635c72da68f39125a73cdd1d1721) includes two dated captures of the same page and a related stylesheet.
+
+For an independent check on an approved test workspace, [book an archive export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
+
 ## Sources
 
 API behavior was checked against [Internet Archive's API overview](https://archive.org/help/wayback_api.php), [its CDX server documentation](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server), [its Save Page Now client and options](https://github.com/internetarchive/gospn), and [its Wayback comparison implementation](https://github.com/internetarchive/wayback-diff). MCP uses the [official TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk).

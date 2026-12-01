@@ -22,8 +22,14 @@
       "repositoryUrl": {
         "url": "https://github.com/defcron/archivedotorg-mcp-unofficial"
       },
-      "licenses": ["spdx:MIT"],
-      "tags": ["web-archiving", "developer-tools", "mcp"]
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "web-archiving",
+        "developer-tools",
+        "mcp"
+      ]
     }
   ],
   "funding": {
@@ -43,7 +49,9 @@
         "amount": 0,
         "currency": "USD",
         "frequency": "monthly",
-        "channels": ["github-sponsors"]
+        "channels": [
+          "github-sponsors"
+        ]
       },
       {
         "guid": "one-time-support",
@@ -53,7 +61,21 @@
         "amount": 0,
         "currency": "USD",
         "frequency": "one-time",
-        "channels": ["github-sponsors"]
+        "channels": [
+          "github-sponsors"
+        ]
+      },
+      {
+        "guid": "archive-connector-reliability",
+        "status": "active",
+        "name": "Archive connector reliability and maintenance",
+        "description": "One-time funding for 125 hours of MIT-licensed maintenance at US$80 per hour. Scope covers capture lookup and replay regression fixtures (40 hours), upstream timeout and rate-limit handling with offline tests (35 hours), Docker and local setup verification (25 hours), and release documentation and a maintenance handoff (25 hours). Work uses synthetic fixtures and public archives. The connector is independently maintained and is unaffiliated with Internet Archive.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "github-sponsors"
+        ]
       }
     ]
   }

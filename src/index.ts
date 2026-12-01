@@ -1,5 +1,10 @@
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
-import { createServer, VERSION } from "./server";
+import {
+  ARCHIVE_EXPORT_KIT_URL,
+  ARCHIVE_EXPORT_QA_URL,
+  createServer,
+  VERSION,
+} from "./server";
 import { ArchiveHttp, boundedText } from "./upstream";
 // Optional secret bindings are deliberately not configured for the public preview.
 export interface Env {
@@ -44,7 +49,7 @@ export default {
       );
     if (path === "/")
       return new Response(
-        `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Internet Archive MCP · Unofficial</title><style>body{font:18px/1.65 system-ui;max-width:760px;margin:70px auto;padding:24px;background:#f6f3eb;color:#222}code{background:#e5e1d7;padding:4px 8px}h1{line-height:1.2}a{color:#125b75}</style><h1>Internet Archive MCP</h1><p>Unofficial Wayback Machine tools for AI assistants · v${VERSION}</p><p>Connect using Streamable HTTP at <code>/mcp</code>.</p><p>Search captures, read archived pages, compare dates, explore timelines and submit public pages to Save Page Now.</p><p>This public preview uses anonymous Internet Archive access. Archive restrictions, rate limits and authentication requirements still apply.</p><p><a href="https://github.com/defcron/archivedotorg-mcp-unofficial">Source, setup guide, tool list and limitations</a></p><p>Not affiliated with or endorsed by the Internet Archive.</p></html>`,
+        `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Internet Archive MCP · Unofficial</title><style>body{font:18px/1.65 system-ui;max-width:760px;margin:70px auto;padding:24px;background:#f6f3eb;color:#222}code{background:#e5e1d7;padding:4px 8px}h1{line-height:1.2}a{color:#125b75}</style><h1>Internet Archive MCP</h1><p>Unofficial Wayback Machine tools for AI assistants · v${VERSION}</p><p>Connect using Streamable HTTP at <code>/mcp</code>.</p><p>Search captures, read archived pages, compare dates, explore timelines and submit public pages to Save Page Now.</p><p>This public preview uses anonymous Internet Archive access. Archive restrictions, rate limits and authentication requirements still apply.</p><p><a href="https://github.com/defcron/archivedotorg-mcp-unofficial">Source, setup guide, tool list and limitations</a></p><p>Checking archive exports or WARC files? <a href="${ARCHIVE_EXPORT_QA_URL}">See free export QA examples</a> or <a href="${ARCHIVE_EXPORT_KIT_URL}">buy the offline QA kit for 49 USDC on Base</a>.</p><p>Not affiliated with or endorsed by the Internet Archive.</p></html>`,
         {
           headers: {
             ...cors,

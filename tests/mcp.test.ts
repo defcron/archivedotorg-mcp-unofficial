@@ -75,9 +75,11 @@ describe("actual Worker + official MCP client", () => {
   });
   it("serves guide and prompt", async () => {
     expect((await client.listResources()).resources).toHaveLength(1);
-    expect(
-      (await client.readResource({ uri: "wayback://guide" })).contents,
-    ).toHaveLength(1);
+    const guide = await client.readResource({ uri: "wayback://guide" });
+    expect(guide.contents).toHaveLength(1);
+    expect(guide.contents[0]).toMatchObject({
+      text: expect.stringContaining("#archive-export-and-replay-checks"),
+    });
     expect(
       (
         await client.getPrompt({
@@ -86,6 +88,14 @@ describe("actual Worker + official MCP client", () => {
         })
       ).messages,
     ).toHaveLength(1);
+  });
+  it("links the archive export sample and paid kit on the landing page", async () => {
+    const response = await mf.dispatchFetch("https://worker.test/");
+    expect(response.status).toBe(200);
+    const html = await response.text();
+    expect(html).toContain("#archive-export-and-replay-checks");
+    expect(html).toContain("https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i");
+    expect(html).toContain("buy the offline QA kit for 49 USDC on Base");
   });
   it("does not serve an old SSE endpoint accidentally", async () => {
     expect((await mf.dispatchFetch("https://worker.test/sse")).status).toBe(

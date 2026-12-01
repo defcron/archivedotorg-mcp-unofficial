@@ -22,14 +22,8 @@
       "repositoryUrl": {
         "url": "https://github.com/defcron/archivedotorg-mcp-unofficial"
       },
-      "licenses": [
-        "spdx:MIT"
-      ],
-      "tags": [
-        "web-archiving",
-        "developer-tools",
-        "mcp"
-      ]
+      "licenses": ["spdx:MIT"],
+      "tags": ["web-archiving", "developer-tools", "mcp"]
     }
   ],
   "funding": {
@@ -49,9 +43,7 @@
         "amount": 0,
         "currency": "USD",
         "frequency": "monthly",
-        "channels": [
-          "github-sponsors"
-        ]
+        "channels": ["github-sponsors"]
       },
       {
         "guid": "one-time-support",
@@ -61,9 +53,7 @@
         "amount": 0,
         "currency": "USD",
         "frequency": "one-time",
-        "channels": [
-          "github-sponsors"
-        ]
+        "channels": ["github-sponsors"]
       },
       {
         "guid": "archive-connector-reliability",
@@ -73,9 +63,7 @@
         "amount": 10000,
         "currency": "USD",
         "frequency": "one-time",
-        "channels": [
-          "github-sponsors"
-        ]
+        "channels": ["github-sponsors"]
       }
     ]
   }

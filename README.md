@@ -118,6 +118,8 @@ If this project is useful to your work, you can [sponsor its maintenance on GitH
 
 For archive transfers, use the [offline WARC download checker](https://gist.github.com/defcron/5edf3bce04c7f926a283a8a4822023c4) to compare compressed files against a complete WASAPI-style inventory. The [synthetic WARC replay fixture](https://gist.github.com/defcron/07ef635c72da68f39125a73cdd1d1721) includes two dated captures of the same page and a related stylesheet.
 
+For an exportable table of capture dates and replay links, use the [Wayback Capture Index Actor](https://github.com/gptenv/wayback-capture-index-actor). The Actor runs locally and exports records from the hosted connector.
+
 The offline archive QA kit bundles local checks for inventory drift, downloaded WARC bytes, and replica fixity with synthetic controls and a sign-off worksheet. [Buy and download for 49 USDC on Base](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i) or [order with delivery through WURK for US$49](https://wurk.fun/store/7997da61-1b95-4cd3-8b48-0c32216172de).
 
 For an independent check in an approved test workspace, [book an archive export and replay review for CAD $1,000](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
